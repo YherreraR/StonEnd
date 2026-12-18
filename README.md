@@ -1,6 +1,13 @@
 # PYLOS — La Última Piedra
 
+[![Jugar en línea](https://img.shields.io/badge/%F0%9F%8E%AE_Jugar_en_l%C3%ADnea-GitHub_Pages-22c55e?style=for-the-badge)](https://yherrerar.github.io/StonEnd/)
+[![Deploy to GitHub Pages](https://github.com/YherreraR/StonEnd/actions/workflows/deploy.yml/badge.svg)](https://github.com/YherreraR/StonEnd/actions/workflows/deploy.yml)
+
 Juego de estrategia 3D para dos jugadores (local u online) construido con **React + Vite + TypeScript + Tailwind CSS**.
+
+🌐 **Demo en vivo:** https://yherrerar.github.io/StonEnd/
+
+![Captura de PYLOS en juego](docs/screenshot.jpg)
 
 ## 🎮 ¿De qué trata?
 
