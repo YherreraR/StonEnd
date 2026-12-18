@@ -568,9 +568,10 @@ export default function App() {
           <Overlay solid>
             <div className="flex flex-col items-center">
               <Pyramid />
+              <span className="mb-1.5 text-[10px] font-black uppercase tracking-[0.42em] text-emerald-300/80">La Última Piedra</span>
               <div className="flex items-end gap-3">
-                <h1 className="font-display text-6xl uppercase leading-[0.82] tracking-[0.04em] text-amber-50 [text-shadow:0_4px_0_#8a5620,0_10px_26px_rgba(0,0,0,.6)] sm:text-7xl">
-                  PYLOS
+                <h1 className="font-display text-5xl uppercase leading-[0.82] tracking-[0.02em] text-amber-50 [text-shadow:0_4px_0_#8a5620,0_10px_26px_rgba(0,0,0,.6)] sm:text-7xl">
+                  STONEND
                 </h1>
                 <span className="mb-2 hidden text-[10px] font-black uppercase tracking-[0.3em] text-emerald-300/80 sm:block">3D · Online</span>
               </div>

@@ -338,7 +338,7 @@ export function useOnline({ language, stateRef, setState, playEvents, onMatchBeg
     const url = mgr.shareUrl;
     if (navigator.share) {
       try {
-        await navigator.share({ title: 'PYLOS', text: i18nCopy[language].joinDetected(mgr.roomCode), url });
+        await navigator.share({ title: 'StonEnd', text: i18nCopy[language].joinDetected(mgr.roomCode), url });
         return;
       } catch {
         /* cancelled: fall back to copying */

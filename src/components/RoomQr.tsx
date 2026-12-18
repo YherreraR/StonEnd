@@ -44,7 +44,7 @@ function QrTile({ payload, size, label, withRef = false, canvasRef }: TileProps)
 /**
  * Invite QR: any phone camera reads it and lands straight in the room, which
  * beats dictating five letters across a table. Code-only mode keeps the modules
- * fat for a screen that is far away or a rival who already has PYLOS open.
+ * fat for a screen that is far away or a rival who already has StonEnd open.
  */
 export default function RoomQr({ language, shareUrl, code, onCopy }: Props) {
   const t = copy[language];
@@ -53,7 +53,7 @@ export default function RoomQr({ language, shareUrl, code, onCopy }: Props) {
   const [saved, setSaved] = useState(false);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
 
-  const payload: string | string[] = mode === 'link' ? shareUrl || code : ['PYLOS', t.roomCodeLabel, code];
+  const payload: string | string[] = mode === 'link' ? shareUrl || code : ['STONEND', t.roomCodeLabel, code];
   const plain = Array.isArray(payload) ? payload.join(' ') : payload;
 
   const save = () => {
@@ -61,7 +61,7 @@ export default function RoomQr({ language, shareUrl, code, onCopy }: Props) {
     if (!canvas) return;
     const link = document.createElement('a');
     link.href = canvas.toDataURL('image/png');
-    link.download = `pylos-${code}.png`;
+    link.download = `stonend-${code}.png`;
     link.click();
     setSaved(true);
     window.setTimeout(() => setSaved(false), 1800);

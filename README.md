@@ -1,4 +1,4 @@
-# PYLOS — La Última Piedra
+# StonEnd — La Última Piedra
 
 [![Jugar en línea](https://img.shields.io/badge/%F0%9F%8E%AE_Jugar_en_l%C3%ADnea-GitHub_Pages-22c55e?style=for-the-badge)](https://yherrerar.github.io/StonEnd/)
 [![Deploy to GitHub Pages](https://github.com/YherreraR/StonEnd/actions/workflows/deploy.yml/badge.svg)](https://github.com/YherreraR/StonEnd/actions/workflows/deploy.yml)
@@ -7,11 +7,11 @@ Juego de estrategia 3D para dos jugadores (local u online) construido con **Reac
 
 🌐 **Demo en vivo:** https://yherrerar.github.io/StonEnd/
 
-![Captura de PYLOS en juego](docs/screenshot.jpg)
+![Captura de StonEnd en juego](docs/screenshot.jpg)
 
 ## 🎮 ¿De qué trata?
 
-PYLOS es un juego abstracto de tablero donde dos jugadores construyen una pirámide de esferas.
+**StonEnd** es un juego abstracto de tablero donde dos jugadores construyen una pirámide de esferas.
 Gana quien coloque la esfera superior (la cúspide) de la pirámide, o quien deje al rival sin jugadas.
 
 - **Colocar**: añade una esfera en un hueco válido (sobre el tablero o sobre 4 esferas).
@@ -90,4 +90,11 @@ src/
 
 ## 📄 Licencia
 
-Uso educativo / personal.
+Distribuido bajo licencia **MIT**. Consulta [LICENSE](LICENSE).
+
+Copyright © 2026 YherreraR.
+
+## ⚖️ Aviso legal
+
+StonEnd es un proyecto independiente **inspirado** en el juego de mesa *Pylos* de Gigamic.
+No está afiliado, patrocinado ni respaldado por Gigamic. *Pylos* es una marca de su respectivo titular.

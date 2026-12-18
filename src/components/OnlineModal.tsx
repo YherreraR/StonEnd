@@ -97,7 +97,7 @@ export default function OnlineModal({
           <div className="pointer-events-none absolute -right-10 -top-16 h-40 w-40 rounded-full bg-emerald-400/20 blur-3xl" />
           <div className="flex items-start justify-between gap-3">
             <div>
-              <p className="text-[10px] font-black uppercase tracking-[0.34em] text-emerald-300/80">PYLOS · {t.onlineBadge}</p>
+              <p className="text-[10px] font-black uppercase tracking-[0.34em] text-emerald-300/80">STONEND · {t.onlineBadge}</p>
               <h2 className="mt-1 text-3xl font-black leading-none tracking-tight">{t.onlineTitle}</h2>
               <p className="mt-2 max-w-[19rem] text-xs leading-relaxed text-amber-100/60">{t.onlineSub}</p>
             </div>

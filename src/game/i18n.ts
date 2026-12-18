@@ -13,7 +13,7 @@ export function initialLanguage(): Language {
 
 export const copy = {
   en: {
-    pageTitle: 'PYLOS | Two-Player Pyramid Strategy',
+    pageTitle: 'StonEnd | Two-Player Pyramid Strategy',
     language: 'Language',
     light: 'Light',
     dark: 'Dark',
@@ -59,7 +59,7 @@ export const copy = {
     back: 'Back',
     clear: 'Clear',
     cancel: 'Cancel',
-    boardLabel: '3D Pylos board. Drag to rotate, pinch or scroll to zoom. Use arrow keys to select spots and Enter to play.',
+    boardLabel: '3D StonEnd board. Drag to rotate, pinch or scroll to zoom. Use arrow keys to select spots and Enter to play.',
     view3d: '3D view',
     orbitHint: 'Drag to rotate · Pinch or scroll to zoom',
     exploreHint: 'Free look · Explore the pyramid while waiting',
@@ -131,7 +131,7 @@ export const copy = {
     onlineModeBlock: 'Online match is live. Restart is only allowed after a rematch is accepted.',
     qrTitle: 'Invite QR',
     qrHint: 'Point any phone camera here to drop straight into the room.',
-    qrCodeHint: 'For a rival who already has PYLOS open: read them the code.',
+    qrCodeHint: 'For a rival who already has StonEnd open: read them the code.',
     qrModeLink: 'Link',
     qrModeCode: 'Code only',
     qrExpand: 'Show QR full screen',
@@ -163,7 +163,7 @@ export const copy = {
     },
   },
   es: {
-    pageTitle: 'PYLOS | Estrategia para dos jugadores',
+    pageTitle: 'StonEnd | Estrategia para dos jugadores',
     language: 'Idioma',
     light: 'Claro',
     dark: 'Oscuro',
@@ -209,7 +209,7 @@ export const copy = {
     back: 'Volver',
     clear: 'Borrar',
     cancel: 'Cancelar',
-    boardLabel: 'Tablero 3D de Pylos. Arrastra para girar; pellizca o usa la rueda para acercar. Usa las flechas para elegir un hueco e Intro para jugar.',
+    boardLabel: 'Tablero 3D de StonEnd. Arrastra para girar; pellizca o usa la rueda para acercar. Usa las flechas para elegir un hueco e Intro para jugar.',
     view3d: 'Vista 3D',
     orbitHint: 'Arrastra para girar · Pellizca o usa la rueda para acercar',
     exploreHint: 'Vista libre · Gira la pirámide mientras esperas',
@@ -281,7 +281,7 @@ export const copy = {
     onlineModeBlock: 'Partida online activa. Solo se puede reiniciar tras aceptar la revancha.',
     qrTitle: 'QR de invitación',
     qrHint: 'Apunta la cámara de cualquier celular aquí y entra directo a la sala.',
-    qrCodeHint: 'Para un rival que ya tiene PYLOS abierto: dicte el código.',
+    qrCodeHint: 'Para un rival que ya tiene StonEnd abierto: dicte el código.',
     qrModeLink: 'Enlace',
     qrModeCode: 'Solo código',
     qrExpand: 'QR a pantalla completa',
